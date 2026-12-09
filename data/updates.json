@@ -17,6 +17,16 @@
   },
   "items": [
     {
+      "id": "solaris-2026-12-10",
+      "app": "solaris",
+      "status": "released",
+      "date": "2026-12-10",
+      "title": "宇宙開発の歴史に 14 の体験が加わりました",
+      "body": "● **14 の体験**：［宇宙開発の歴史］から、本物の記録をもとにした 14 の出来事を体験できます。\n● **月へ**：ルナ9号（1966・はじめて月にそっと着いた探査機）／アポロ8号（1968・はじめて人が月を回った「地球の出」）／アルテミス1号（2022・人を乗せずに月の裏を回った）／SLIM（2024・日本初の月着陸・ねらった場所へのピンポイント着陸）\n● **火星へ**：バイキング1号（1976・火星に降りて地面の写真を送った）／キュリオシティ（2012・空中クレーンでローバーを降ろした）\n● **宇宙の望遠鏡と宇宙ステーション**：サリュート1号（1971・世界で最初の宇宙ステーション）／ハッブル宇宙望遠鏡（1990・鏡のまちがいを宇宙で直した）／ジェイムズ・ウェッブ宇宙望遠鏡（2021・日よけと金の鏡を宇宙で広げた）\n● **ロケットの新しい時代**：ファルコン1（2006〜2009・3 回の失敗のあと 4 回目で軌道へ）／ファルコン9 の着陸（2015・1段目がはじめて立って帰ってきた）／ファルコン・ヘビー（2018・横の 2 本がならんで着陸）／クルードラゴン（2020・会社の宇宙船で人を宇宙ステーションへ）／スターシップ（2024・ブースターを塔の腕でキャッチ）\n● **記録と推定を分けて表示**：記録にない部分（道すじの一部など）は、画面に「推定」と出します。",
+      "title_en": "14 new experiences in the History of spaceflight",
+      "body_en": "● **14 experiences**: From History of spaceflight, you can relive 14 events based on real records.\n● **To the Moon**: Luna 9 (1966, the first soft landing on the Moon), Apollo 8 (1968, the first people to orbit the Moon and see \"Earthrise\"), Artemis I (2022, an uncrewed trip around the far side of the Moon), SLIM (2024, Japan's first Moon landing, a pinpoint touchdown).\n● **To Mars**: Viking 1 (1976, landing on Mars and sending pictures from the surface), Curiosity (2012, a rover lowered by a sky crane).\n● **Space telescopes and stations**: Salyut 1 (1971, the world's first space station), the Hubble Space Telescope (1990, its mirror flaw fixed in space), the James Webb Space Telescope (2021, unfolding its sunshield and gold mirror in space).\n● **A new era of rockets**: Falcon 1 (2006–2009, reaching orbit on the fourth try after three failures), the first Falcon 9 landing (2015), Falcon Heavy (2018, two side boosters landing side by side), Crew Dragon (2020, a company-built spacecraft carrying people to the space station), Starship (2024, the booster caught by the tower's arms).\n● **Records and estimates kept apart**: Parts not in the records, such as some flight paths, are marked as estimates on screen."
+    },
+    {
       "id": "solaris-2026-11-08",
       "app": "solaris",
       "status": "released",
